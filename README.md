@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to process audiovisual media (`ffmpeg`, `mkvtoolnix`, `mlt`, `flac`, `mp3splt`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](av/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-av/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-av/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-av/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-av/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/av)](https://hub.docker.com/r/leplusorg/av)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/av)](https://hub.docker.com/r/leplusorg/av)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-av?sort=semver)](https://hub.docker.com/r/leplusorg/av)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10081/badge)](https://bestpractices.coreinfrastructure.org/projects/10081)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10081/badge)](https://www.bestpractices.dev/projects/10081)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-av/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-av)
 
 ## Example without using the filesystem
