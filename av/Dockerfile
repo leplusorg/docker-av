@@ -33,7 +33,7 @@ RUN apk upgrade --no-cache \
     soundtouch=2.4.1-r0 \
     v4l-utils=1.32.0-r1 \
     wavpack=5.9.0-r0 \
-    x265=4.1-r0 \
+    x265=4.2-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
 
