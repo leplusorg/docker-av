@@ -19,7 +19,7 @@ RUN apk upgrade --no-cache \
     curl=8.23.0-r0 \
     darkice=1.6-r0 \
     ffmpeg=8.1.4-r0 \
-    ffmpegthumbnailer=2.2.4-r0 \
+    ffmpegthumbnailer=2.2.4-r1 \
     ffmpegthumbs=26.04.2-r0 \
     flac=1.4.3-r2 \
     git=2.54.1-r0 \
