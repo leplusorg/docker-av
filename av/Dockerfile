@@ -29,7 +29,7 @@ RUN apk upgrade --no-cache \
     pipx=1.14.0-r0 \
     py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
-    pipewire=1.6.8-r4 \
+    pipewire=1.6.12-r2 \
     soundtouch=2.4.1-r0 \
     v4l-utils=1.32.0-r1 \
     wavpack=5.9.0-r0 \
