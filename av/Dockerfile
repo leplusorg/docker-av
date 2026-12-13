@@ -21,7 +21,7 @@ RUN apk upgrade --no-cache \
     ffmpeg=8.1.4-r0 \
     ffmpegthumbnailer=2.2.4-r0 \
     ffmpegthumbs=26.04.2-r0 \
-    flac=1.4.3-r2 \
+    flac=1.5.0-r0 \
     git=2.54.1-r0 \
     mkvtoolnix=99.0-r1 \
     mlt=7.36.1-r1 \
