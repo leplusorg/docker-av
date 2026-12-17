@@ -16,7 +16,7 @@ RUN apk upgrade --no-cache \
     audiofile=0.3.6-r3 \
     blind=1.1-r6 \
     coreutils=9.11-r3 \
-    curl=8.23.0-r0 \
+    curl=8.24.0-r0 \
     darkice=1.6-r0 \
     ffmpeg=9.1-r0 \
     ffmpegthumbnailer=2.2.4-r0 \
