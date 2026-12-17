@@ -26,7 +26,7 @@ RUN apk upgrade --no-cache \
     mkvtoolnix=99.0-r1 \
     mlt=7.42.0-r0 \
     mp3splt=2.6.2-r1 \
-    pipx=1.14.0-r0 \
+    pipx=1.18.16-r0 \
     py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     pipewire=1.6.12-r2 \
