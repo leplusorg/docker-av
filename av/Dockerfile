@@ -15,25 +15,25 @@ RUN apk upgrade --no-cache \
     && apk add --no-cache \
     audiofile=0.3.6-r3 \
     blind=1.1-r6 \
-    coreutils=9.11-r0 \
-    curl=8.23.0-r0 \
+    coreutils=9.11-r3 \
+    curl=8.24.0-r0 \
     darkice=1.6-r0 \
-    ffmpeg=8.1.4-r0 \
+    ffmpeg=9.1-r0 \
     ffmpegthumbnailer=2.2.4-r0 \
-    ffmpegthumbs=26.04.2-r0 \
+    ffmpegthumbs=26.08.3-r0 \
     flac=1.5.0-r0 \
     git=2.54.1-r0 \
     mkvtoolnix=99.0-r1 \
-    mlt=7.36.1-r1 \
+    mlt=7.42.0-r0 \
     mp3splt=2.6.2-r1 \
     pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
-    pipewire=1.6.8-r4 \
+    pipewire=1.6.12-r2 \
     soundtouch=2.4.1-r0 \
     v4l-utils=1.32.0-r1 \
     wavpack=5.9.0-r0 \
-    x265=4.1-r0 \
+    x265=4.2-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
 
