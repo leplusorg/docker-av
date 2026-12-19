@@ -1,6 +1,8 @@
 # Audiovisual
 
-Multi-platform Docker container with utilities to process audiovisual media (`ffmpeg`, `mkvtoolnix`, `mlt`, `flac`, `mp3splt`...).
+Multi-platform Docker image and GitHub Action with utilities to process and convert audio and video files (`ffmpeg`, `yt-dlp`, `mkvtoolnix`, `mlt`, `flac`, `mp3splt`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/av).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](av/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-av/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-av/actions?query=workflow:"Docker"+branch:main)
