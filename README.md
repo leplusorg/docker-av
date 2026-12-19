@@ -73,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert a video to MP4
-        uses: leplusorg/docker-av@v3.25.0
+        uses: leplusorg/docker-av@fdab552de1412e6b107d35dbde147fcdd47faed7 # v3.25.0
         with:
           args: ffmpeg -i input.mkv -c copy output.mp4
 ```
@@ -94,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert a video to MP4
-  uses: leplusorg/docker-av@v3.25.0
+  uses: leplusorg/docker-av@fdab552de1412e6b107d35dbde147fcdd47faed7 # v3.25.0
   with:
     network: default
     args: ffmpeg -i input.mkv -c copy output.mp4
@@ -122,10 +122,11 @@ The action runs the `leplusorg/av` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`av/Dockerfile`](av/Dockerfile), which is also what names each release), so
 pinning to the release's full commit SHA works the same way and is the safest
-option, since a SHA cannot be moved like a tag can:
+option, since a SHA cannot be moved like a tag can. That is the form
+the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-av@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-av@fdab552de1412e6b107d35dbde147fcdd47faed7 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
