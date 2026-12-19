@@ -223,7 +223,7 @@ cosign verify leplusorg/av --certificate-identity-regexp 'https://github\.com/le
 The output should look something like this:
 
 ```text
-Verification for index.docker.io/leplusorg/xml:main --
+Verification for index.docker.io/leplusorg/av:latest --
 The following checks were performed on each of these signatures:
   - The cosign claims were validated
   - Existence of the claims in the transparency log was verified offline
